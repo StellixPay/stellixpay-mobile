@@ -1,4 +1,4 @@
-rootProject.name = "PayStell"
+rootProject.name = "StellixPay"
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
 pluginManagement {
