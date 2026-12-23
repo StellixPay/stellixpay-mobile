@@ -1,8 +1,8 @@
-# PayStell Mobile 📱💫  
+# StellixPay Mobile 📱💫  
 
 > A mobile payment system powered by Stellar for fast, secure transactions.  
 
-PayStell Mobile enables users to send and receive payments on the Stellar network seamlessly. Built with Kotlin, it ensures secure, low-cost, and instant transactions directly from your mobile device.  
+StellixPay Mobile enables users to send and receive payments on the Stellar network seamlessly. Built with Kotlin, it ensures secure, low-cost, and instant transactions directly from your mobile device.  
 
 ## 🚀 Features  
 
@@ -24,10 +24,10 @@ PayStell Mobile enables users to send and receive payments on the Stellar networ
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourorganization/paystell-mobile.git
+git clone https://github.com/yourorganization/stellixpay-mobile.git
 
 # Open the project in Android Studio
-cd paystell-mobile
+cd stellixpay-mobile
 
 # Sync dependencies and build the project
 ./gradlew build
@@ -41,7 +41,7 @@ cd paystell-mobile
 
 ## 🤝 Contributing  
 
-We welcome contributions! Please check our [CONTRIBUTING GUIDE](https://github.com/PayStell/paystell-mobile/blob/main/CONTRIBUTORS_GUIDE.md) before submitting PRs.  
+We welcome contributions! Please check our [CONTRIBUTING GUIDE](https://github.com/StellixPay/stellixpay-mobile/blob/main/CONTRIBUTORS_GUIDE.md) before submitting PRs.  
 
 1. Fork the repository  
 2. Create a feature branch (`git checkout -b feat/AmazingFeature`)  
@@ -55,8 +55,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 💬 Community  
 
-- [Telegram](https://t.me/paystelldev)  
-- [x.com](https://x.com/paystell)  
+- [Telegram](https://t.me/stellixpaydev)  
+- [x.com](https://x.com/stellixpay)  
 
 ## 🧑‍💻 Team  
 
@@ -66,6 +66,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## ⭐ Support the Project  
 
-If you find PayStell Mobile useful, please consider:  
+If you find StellixPay Mobile useful, please consider:  
 - Starring the repository ⭐  
 - Sharing the project 🚀  

@@ -57,11 +57,11 @@ kotlin {
 }
 
 android {
-    namespace = "org.paystell.app"
+    namespace = "org.stellixpay.app"
     compileSdk = libs.versions.android.compileSdk.get().toInt()
 
     defaultConfig {
-        applicationId = "org.paystell.app"
+        applicationId = "org.stellixpay.app"
         minSdk = libs.versions.android.minSdk.get().toInt()
         targetSdk = libs.versions.android.targetSdk.get().toInt()
         versionCode = 1
