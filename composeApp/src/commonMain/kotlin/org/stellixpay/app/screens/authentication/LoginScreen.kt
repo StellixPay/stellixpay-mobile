@@ -62,6 +62,7 @@ fun LoginScreen(
         
         var emailError by remember { mutableStateOf("") }
         var passwordError by remember { mutableStateOf("") }
+        var isLoading by remember { mutableStateOf(false) }
         
         // Mock biometric authentication dialog state
         var showBiometricPrompt by remember { mutableStateOf(false) }
@@ -79,9 +80,13 @@ fun LoginScreen(
         }
         
         fun handleLogin() {
+            // Ignore repeated taps while a login is already in progress
+            if (isLoading) return
+
             val (isValid, errorMessage) = validateLoginInput(email, password)
             
             if (isValid) {
+                isLoading = true
                 // Mock login success for now
                 
                 // Launch navigation and snackbar independently
@@ -228,7 +233,8 @@ fun LoginScreen(
                     
                     StellixPayButton(
                         text = "Login",
-                        onClick = { handleLogin() }
+                        onClick = { handleLogin() },
+                        enabled = !isLoading
                     )
                     
                     Spacer(modifier = Modifier.height(24.dp))
