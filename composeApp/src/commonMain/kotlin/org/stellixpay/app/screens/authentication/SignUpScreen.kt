@@ -96,8 +96,11 @@ fun SignUpScreen(
             if (password.isEmpty()) {
                 passwordError = ValidationErrorMessages.EMPTY_PASSWORD
                 isValid = false
-            } else if (!isValidPassword(password)) {
+            } else if (password.length < 8) {
                 passwordError = ValidationErrorMessages.PASSWORD_TOO_SHORT
+                isValid = false
+            } else if (!isValidPassword(password)) {
+                passwordError = ValidationErrorMessages.INVALID_PASSWORD
                 isValid = false
             } else {
                 passwordError = ""

@@ -40,5 +40,7 @@ object ValidationErrorMessages {
     const val INVALID_EMAIL = "Please enter a valid email address"
     const val EMPTY_PASSWORD = "Password is required"
     const val PASSWORD_TOO_SHORT = "Password must be at least 8 characters long"
+    const val INVALID_PASSWORD =
+        "Password must include an uppercase letter, a lowercase letter, a number, and a special character"
     const val PASSWORDS_DO_NOT_MATCH = "Passwords do not match"
 } 
