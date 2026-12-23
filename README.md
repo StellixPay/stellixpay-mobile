@@ -53,17 +53,6 @@ We welcome contributions! Please check our [CONTRIBUTING GUIDE](https://github.c
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.  
 
-## 💬 Community  
-
-- [Telegram](https://t.me/stellixpaydev)  
-- [x.com](https://x.com/stellixpay)  
-
-## 🧑‍💻 Team  
-
-- [Manuel Paredes](https://github.com/MPSxDev)  
-- [Renzo Espinosa](https://github.com/respp)  
-- Contributions from the open-source community and OnlyDust  
-
 ## ⭐ Support the Project  
 
 If you find StellixPay Mobile useful, please consider:  
